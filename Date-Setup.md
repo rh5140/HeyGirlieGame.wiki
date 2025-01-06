@@ -1,0 +1,3 @@
+- Set the LoveInterest in the ScenePrefab
+- Set the correct starting node for the dialogue
+- Create a new Yarn file for each date and make sure it's listed under the **Yarn Project**
