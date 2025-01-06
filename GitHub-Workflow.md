@@ -11,7 +11,7 @@ Once you're ready to push your commits to the remote, make sure to pull any chan
 # Code review
 Conditions for approving PRs
 - Code is clear and understandable
-- Code performs as expected
+- Code/implementation performs as expected
 - Code compiles (test in the Unity editor)
 
 Request changes if there are any issues!
