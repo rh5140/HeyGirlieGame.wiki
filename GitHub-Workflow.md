@@ -9,8 +9,14 @@ A commit is a snapshot of the current state of the project, and with each commit
 Once you're ready to push your commits to the remote, make sure to pull any changes first. 
 
 # Code review
+## What to look for
+- Code is clear and understandable
+- Code performs as expected
+- Code compiles (test in the Unity editor)
 
-If other people aren't present to discuss your changes synchronously, make a pull request on GitHub so people can look at it later. Two people must approve a PR before it is merged.
+Request changes if there are any issues!
+
+Two people must approve a PR before it is merged.
 
 # Resolving merge conflicts
 
