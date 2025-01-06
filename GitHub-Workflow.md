@@ -9,7 +9,7 @@ A commit is a snapshot of the current state of the project, and with each commit
 Once you're ready to push your commits to the remote, make sure to pull any changes first. 
 
 # Code review
-## What to look for
+Conditions for approving PRs
 - Code is clear and understandable
 - Code performs as expected
 - Code compiles (test in the Unity editor)
