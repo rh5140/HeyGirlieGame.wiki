@@ -6,4 +6,5 @@
 - Set the correct starting node for the dialogue in Dialogue Runner (attached to Dialogue System)
 ![image](https://github.com/user-attachments/assets/d93cb11c-5b5b-4b87-9c20-85520106918b)
 - Create a new Yarn file for each date in Yarn Scripts/Routes/Character and make sure it's listed under the **Yarn Project**
+  - Simply copy-paste the date from the writers' docs
 ![image](https://github.com/user-attachments/assets/a1491b85-8c96-443a-8209-57bf8813e425)
