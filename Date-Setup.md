@@ -11,5 +11,15 @@
   - For consistency, name the file in NameDate# format
   - Copy-paste the date from the writers' docs into the Yarn files
     - Make sure the title matches the node the Dialogue Runner will be running!
+    - Add the day you uploaded the date (like February 22) as a line in the Yarn script so when playing the game, people know which version is implemented
+
+```csharp
+title: Date1
+---
+February 22 // just add a new line at the start!
+// whatever else is in the scene
+<<jump Cassandra>>
+===
+```
 
 ![image](https://github.com/user-attachments/assets/a1491b85-8c96-443a-8209-57bf8813e425)
