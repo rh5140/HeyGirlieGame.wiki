@@ -1,10 +1,15 @@
-- Add the date to the list in LoveInterest (NOTE: this seems merge conflict-prone ngl, radish can set them up for all dates on Wed night so you don't have to worry about it)
+- Add the date to the list in LoveInterest
 ![image](https://github.com/user-attachments/assets/907541b1-cc8a-40fa-bb55-c4b75afa0e46)
 - Create/edit the scene named NameDate# in the character-specific folder in the Scenes folder (e.g. GertieDate1 in Scenes/Gertie)
+  - Make sure to add this scene to the BuildProfile!
 - Set the LoveInterest in the ScenePrefab
 ![image](https://github.com/user-attachments/assets/b55d0c27-9052-451a-b81a-2805851b394f)
 - Set the correct starting node for the dialogue in Dialogue Runner (attached to Dialogue System)
 ![image](https://github.com/user-attachments/assets/d93cb11c-5b5b-4b87-9c20-85520106918b)
 - Create a new Yarn file for each date in Yarn Scripts/Routes/Character and make sure it's listed under the **Yarn Project**
-  - Simply copy-paste the date from the writers' docs
+  - https://docs.yarnspinner.dev/using-yarnspinner-with-unity/importing-yarn-files/yarn-projects
+  - For consistency, name the file in NameDate# format
+  - Copy-paste the date from the writers' docs into the Yarn files
+    - Make sure the title matches the node the Dialogue Runner will be running!
+
 ![image](https://github.com/user-attachments/assets/a1491b85-8c96-443a-8209-57bf8813e425)
