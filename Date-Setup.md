@@ -1,5 +1,3 @@
-- Add the date to the list in LoveInterest
-![image](https://github.com/user-attachments/assets/907541b1-cc8a-40fa-bb55-c4b75afa0e46)
 - Create/edit the scene named NameDate# in the character-specific folder in the Scenes folder (e.g. GertieDate1 in Scenes/Gertie)
   - Make sure to add this scene to the BuildProfile!
 - Set the LoveInterest in the ScenePrefab
