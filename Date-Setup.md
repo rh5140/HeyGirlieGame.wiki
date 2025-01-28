@@ -22,3 +22,4 @@ February 22 // just add a new line at the start!
 
 ![image](https://github.com/user-attachments/assets/a1491b85-8c96-443a-8209-57bf8813e425)
 - Add a Cassandra Yarn script to the Yarn project if your character doesn't have one (look at Kipperlilly, Gertie, or Fig for reference and copy what's in their Cassandra file)
+- Check that everything runs and that the date can be accessed through the test menu before opening a PR
