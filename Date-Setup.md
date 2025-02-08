@@ -2,7 +2,7 @@
   - Make sure to add this scene to the BuildProfile!
 - Set the LoveInterest in the ScenePrefab
 ![image](https://github.com/user-attachments/assets/b55d0c27-9052-451a-b81a-2805851b394f)
-- Set the correct starting node for the dialogue in Dialogue Runner (attached to Dialogue System)
+- Set the correct starting node for the dialogue in Dialogue Runner (attached to Dialogue System __Variant__, *screenshot is outdated*)
 ![image](https://github.com/user-attachments/assets/d93cb11c-5b5b-4b87-9c20-85520106918b)
 - Create a new Yarn file for each date in Yarn Scripts/Routes/Character and make sure it's listed under the **Yarn Project**
   - https://docs.yarnspinner.dev/using-yarnspinner-with-unity/importing-yarn-files/yarn-projects
