@@ -1,5 +1,3 @@
-# Importing and implementing assets
-
 **Make sure file names are correct for implementation**
 
 ## Art
