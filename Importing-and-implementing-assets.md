@@ -10,7 +10,7 @@
   * Set up the array in the Inspector based on the [Emote Sprites spreadsheet](https://docs.google.com/spreadsheets/d/1WmhTqcXZ4ta1rNuaHgMIj7v9MTDh04H6dXwO1HXnDOI/edit?gid=0#gid=0)
   * Drag your character sprite prefab under either CharLeftSprite or CharRightSprite in the scene depending on their position
   * See Intro and Cassandra scenes for reference
-* To update sprites, update the *prefab* so that changes will be reflected in all scenes
+* When importing new sprites, update the *prefab* so that changes will be reflected in all scenes
 
 ![image](https://github.com/user-attachments/assets/4f086264-2d58-41ec-a8c7-f485d520f6fc)
 
