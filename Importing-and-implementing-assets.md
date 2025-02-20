@@ -17,3 +17,9 @@
 
 Audio
 * Import settings: https://cldn.dev/guides/Unity-Audio-Best-Practices/
+* Voicelines go in Audio/Voicelines/{CHARACTER}
+* Set up like sprites with an extra VoicelineArrayContainer layer
+
+![image](https://github.com/user-attachments/assets/7900961f-6d57-40c6-be01-756656e4671b)
+ 
+![image](https://github.com/user-attachments/assets/cbd1342d-a063-4cb9-b58e-50bb1c8c3b7e)
