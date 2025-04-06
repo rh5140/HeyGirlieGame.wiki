@@ -5,8 +5,8 @@ Back
 
 0. Canvas (Sprites, Background, etc)
 1. UI (Dialogue, Week & Location, etc)
-2. Testing UI (I think.. can be replaced by texting UI)
-3. Close Button (replace w menu dropdown I think)
+2. Close Button (can be replaced by texting UI)
+3. Testing UI (replace w menu dropdown I think)
 4. Settings & Character Profile Menus
 5. Save Profile Menu
 6. Text Entry Pop-up
