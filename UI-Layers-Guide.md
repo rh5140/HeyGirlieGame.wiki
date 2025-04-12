@@ -7,7 +7,7 @@ Back
 1. UI (Dialogue, Week & Location, etc)
 2. Close Button (can be replaced by texting UI)
 3. Testing UI (replace w menu dropdown I think)
-4. Settings & Character Profile Menus
+4. Settings & Character Profile & Credits Menus
 5. Save Profile Menu
 6. Text Entry Pop-up
 7. Warning Pop-up
